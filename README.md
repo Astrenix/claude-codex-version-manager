@@ -16,7 +16,7 @@ Homebrew Codex，只有本地不存在目标版本时才联网下载。
 ## 安装
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/DoBestone/claude-codex-version-manager/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Astrenix/claude-codex-version-manager/main/install.sh)
 source ~/.cvm/cvm.sh
 ```
 
@@ -41,7 +41,7 @@ bash install.sh --global
 本地克隆安装：
 
 ```bash
-git clone https://github.com/DoBestone/claude-codex-version-manager.git
+git clone https://github.com/Astrenix/claude-codex-version-manager.git
 cd claude-codex-version-manager
 bash install.sh
 source ~/.cvm/cvm.sh
